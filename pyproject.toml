@@ -1,0 +1,11 @@
+[project]
+name = "grok-translator"
+version = "0.1.0"
+description = "Multilingual translator powered by Grok: auto language detection, any target language, brand-name protection"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Lowe Malone"}]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
